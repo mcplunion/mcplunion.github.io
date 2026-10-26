@@ -18,7 +18,7 @@ Meetings happen on the **last Monday of the month**. We might not meet every mon
 - ~~July 27~~
 - August 31, at 7 PM at Runcible Spoon.
 - ~~September 28~~
-- October 26
+- October 26, at 7 PM at the Old National Bank across the street from the library. A link for those that want to join remotely is listed on the agenda.
 - November 30
 - December 28
 
