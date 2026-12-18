@@ -36,7 +36,6 @@ Meetings happen on the **last Monday of the month**. We might not meet every mon
 - All current officers, as listed above
 - Avalon Snell 
 - Mik Breeze 
-- Dakota Erickson
 - Lauren Ondrejack
 - Nadja Kowalchuk
 
