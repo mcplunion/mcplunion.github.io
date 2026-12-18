@@ -6,7 +6,7 @@
 - [How can I find out more?](https://mcplunion.github.io/membership/more-info)
 - [Employee Rights](https://mcplunion.github.io/rights/employee-rights)
 - [Union History](https://mcplunion.github.io/history/union-history)
-- [Public Employee Compensation](https://gateway.ifionline.org/report_builder/Default2.aspx?rptType=employComp&rptVer=a)
+- [Indiana Gateway: Public Employee Compensation](https://gateway.ifionline.org/report_builder/Default2.aspx?rptType=employComp&rptVer=a)
 
 
 ## 2027 Meeting Schedule
